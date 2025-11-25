@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://logodetimes.com/times/flamengo/logo-flamengo-512.png",
+    "nome": "Flamengo",
+    "alternativas": ["Mengão", "CRF", "Fla"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/corinthians/logo-corinthians-512.png",
+    "nome": "Corinthians",
+    "alternativas": ["Timão", "SCCP", "Coringão"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/palmeiras/logo-palmeiras-512.png",
+    "nome": "Palmeiras",
+    "alternativas": ["Verdão", "SEP", "Palestra"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/sao-paulo/logo-sao-paulo-512.png",
+    "nome": "São Paulo",
+    "alternativas": ["SPFC", "Tricolor Paulista", "Soberano"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/wp-content/uploads/vasco-da-gama.png",
+    "nome": "Vasco da Gama",
+    "alternativas": ["Vascão", "Gigante da Colina", "CRVG"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/santos/logo-santos-512.png",
+    "nome": "Santos",
+    "alternativas": ["Peixe", "SFC", "Santástico"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/atletico-mineiro/logo-atletico-mineiro-512.png",
+    "nome": "Atlético Mineiro",
+    "alternativas": ["Galo", "CAM", "Atlético-MG"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/cruzeiro/logo-cruzeiro-512.png",
+    "nome": "Cruzeiro",
+    "alternativas": ["Raposa", "Cruzeiro EC", "Cabuloso"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/gremio/logo-gremio-512.png",
+    "nome": "Grêmio",
+    "alternativas": ["Tricolor Gaúcho", "FBPA", "Imortal"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/internacional/logo-internacional-512.png",
+    "nome": "Internacional",
+    "alternativas": ["Inter", "Colorado", "SCI"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/botafogo/logo-botafogo-512.png",
+    "nome": "Botafogo",
+    "alternativas": ["Fogão", "BFR", "Glorioso"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/fluminense/logo-fluminense-512.png",
+    "nome": "Fluminense",
+    "alternativas": ["Flu", "Tricolor Carioca", "FFC"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/bahia/logo-bahia-512.png",
+    "nome": "Bahia",
+    "alternativas": ["Tricolor de Aço", "ECB", "Esquadrão"],
+    "liga": "Brasileirão Série A"
+  },
+  {
+    "url": "https://logodetimes.com/times/fortaleza/logo-fortaleza-512.png",
+    "nome": "Fortaleza",
+    "alternativas": ["Leão do Pici", "FEC", "Tricolor de Aço"],
+    "liga": "Brasileirão Série A"
+  }
+]

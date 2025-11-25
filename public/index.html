@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚽ Quiz dos Escudos de Futebol</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>⚽ Quiz dos Escudos de Futebol</h1>
+      <p class="subtitle">Teste seus conhecimentos sobre os times brasileiros!</p>
+    </header>
+
+    <!-- Seção de registro do jogador -->
+    <div id="registro-section" class="registro-section">
+      <h2>👤 Bem-vindo!</h2>
+      <p>Digite seu nome para começar a jogar:</p>
+      <div class="input-group">
+        <input 
+          type="text" 
+          id="input-nome" 
+          placeholder="Seu nome..." 
+          maxlength="20"
+          autocomplete="off"
+        >
+        <button id="btn-registrar" class="btn-primary">Entrar no Jogo</button>
+      </div>
+    </div>
+
+    <!-- Área do jogo (inicialmente oculta) -->
+    <div id="jogo-section" class="jogo-section hidden">
+      <!-- Informações do jogador -->
+      <div class="player-info">
+        <div class="player-name">
+          <span class="label">Jogador:</span>
+          <span id="nome-jogador" class="value"></span>
+        </div>
+        <div class="player-score">
+          <span class="label">Pontos:</span>
+          <span id="pontos-jogador" class="value">0</span>
+        </div>
+      </div>
+
+      <!-- Área principal do jogo -->
+      <div class="game-area">
+        <!-- Card do escudo -->
+        <div class="escudo-card">
+          <div class="liga-badge" id="liga-badge">Carregando...</div>
+          <div class="escudo-container">
+            <img 
+              id="escudo-img" 
+              src="" 
+              alt="Escudo do time" 
+              class="escudo-image hidden"
+            >
+            <div id="loading-escudo" class="loading">
+              <div class="spinner"></div>
+              <p>Aguardando próximo escudo...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Área de resposta -->
+        <div class="resposta-area">
+          <h3>🤔 Qual é o time?</h3>
+          <div class="input-group">
+            <input 
+              type="text" 
+              id="input-resposta" 
+              placeholder="Digite o nome do time..." 
+              autocomplete="off"
+              disabled
+            >
+            <button id="btn-responder" class="btn-primary" disabled>
+              Enviar
+            </button>
+          </div>
+          <div id="feedback-mensagem" class="feedback-mensagem"></div>
+        </div>
+      </div>
+
+      <!-- Ranking -->
+      <div class="ranking-section">
+        <h2>🏆 Ranking</h2>
+        <div id="ranking-container" class="ranking-container">
+          <p class="ranking-empty">Nenhum jogador ainda...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>Desenvolvido para Atividade Avaliativa - TADS</p>
+      <p class="footer-hint">💡 Dica: Você pode usar nomes completos ou apelidos dos times!</p>
+    </footer>
+  </div>
+
+  <!-- Socket.io Client -->
+  <script src="/socket.io/socket.io.js"></script>
+  <!-- Client JavaScript -->
+  <script src="client.js"></script>
+</body>
+</html>
