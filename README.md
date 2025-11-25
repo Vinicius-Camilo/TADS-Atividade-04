@@ -169,7 +169,7 @@ Edite o arquivo `escudos.json` e adicione novos objetos seguindo o formato:
 - Verifique o console do navegador (F12) para erros
 
 ### Os escudos não aparecem
-- Verifique sua conexão com a internet (as imagens vêm da Wikipedia)
+- Verifique sua conexão com a internet
 - Abra o console do navegador (F12) e procure por erros
 
 ## 📝 Critérios Atendidos
